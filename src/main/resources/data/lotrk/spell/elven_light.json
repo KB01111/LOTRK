@@ -1,0 +1,35 @@
+{
+  "school": "spell_power:arcane",
+  "type": "ACTIVE",
+  "range": 0,
+  "tier": 1,
+  "learn": { "enabled": true },
+  "active": {
+    "cast": {
+      "duration": 0,
+      "animation": { "id": "spell_engine:two_handed_cast" }
+    }
+  },
+  "release": {
+    "animation": { "id": "spell_engine:two_handed_release" },
+    "sound": { "id": "spell_engine:generic_cast_1" }
+  },
+  "target": { "type": "CASTER" },
+  "deliver": { "type": "DIRECT" },
+  "impacts": [
+    {
+      "action": {
+        "type": "STATUS_EFFECT",
+        "status_effect": {
+          "effect_id": "minecraft:night_vision",
+          "amplifier": 0,
+          "duration": 3600
+        }
+      }
+    }
+  ],
+  "cost": {
+    "cooldown": { "duration": 60.0 },
+    "exhaust": 0.05
+  }
+}

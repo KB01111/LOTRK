@@ -1,0 +1,26 @@
+{
+  "item.lotrk.spell_book/elven": "Elven Spell Book",
+  "item.lotrk.spell_book/elven.description": "A tome of ancient Elvish magic, drawn from the wisdom of the Eldar.",
+
+  "item.lotrk.spell_book/istari": "Istari Spell Book",
+  "item.lotrk.spell_book/istari.description": "A powerful grimoire containing the spells of the Istari wizards.",
+
+  "item.lotrk.spell_book/shadow": "Shadow Spell Book",
+  "item.lotrk.spell_book/shadow.description": "A dark tome bound in shadow, containing spells of the Nazgûl.",
+
+  "item.lotrk.spell_scroll/elven": "Elven Scroll",
+  "item.lotrk.spell_scroll/istari": "Istari Scroll",
+  "item.lotrk.spell_scroll/shadow": "Shadow Scroll",
+
+  "spell.lotrk.elven_mending.name": "Elven Mending",
+  "spell.lotrk.elven_mending.description": "Channel the healing grace of the Eldar, restoring {heal} health.",
+
+  "spell.lotrk.elven_light.name": "Elven Light",
+  "spell.lotrk.elven_light.description": "Invoke the light of Eärendil, granting clear vision in darkness for {effect_duration_1} seconds.",
+
+  "spell.lotrk.istari_blast.name": "Istari Blast",
+  "spell.lotrk.istari_blast.description": "Unleash the raw power of the Istari, dealing {damage} damage to all enemies within 6 blocks.",
+
+  "spell.lotrk.shadow_bolt.name": "Shadow Bolt",
+  "spell.lotrk.shadow_bolt.description": "Hurl a bolt of Shadow energy, dealing {damage} damage to the target."
+}

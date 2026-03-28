@@ -1,0 +1,36 @@
+{
+  "school": "spell_power:lightning",
+  "type": "ACTIVE",
+  "range": 0,
+  "tier": 3,
+  "learn": { "enabled": true },
+  "active": {
+    "cast": {
+      "duration": 0.6,
+      "animation": { "id": "spell_engine:two_handed_cast" }
+    }
+  },
+  "release": {
+    "animation": { "id": "spell_engine:two_handed_release" },
+    "sound": { "id": "spell_engine:generic_cast_1" }
+  },
+  "target": { "type": "CASTER" },
+  "deliver": { "type": "DIRECT" },
+  "impacts": [],
+  "area_impact": {
+    "radius": 6.0,
+    "skip_center_target": true,
+    "impacts": [
+      {
+        "action": {
+          "type": "DAMAGE",
+          "damage": { "spell_power_coefficient": 1.8 }
+        }
+      }
+    ]
+  },
+  "cost": {
+    "cooldown": { "duration": 12.0 },
+    "exhaust": 0.3
+  }
+}

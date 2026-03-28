@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "lotrk",
+  "version": "${version}",
+  "name": "LOTRK — Lord of the Rings Kotlin",
+  "description": "Brings the magic of Middle-earth to Minecraft. Powered by SpellEngine, featuring Elvish, Istari, and Shadow spell schools.",
+  "authors": ["kevinsmod"],
+  "contact": {
+    "homepage": "https://github.com/kevinsmod/lotrk",
+    "sources": "https://github.com/kevinsmod/lotrk"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "assets/lotrk/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      {
+        "value": "kevinsmod.LOTRK",
+        "adapter": "kotlin"
+      }
+    ],
+    "client": [
+      {
+        "value": "kevinsmod.LOTRKClient",
+        "adapter": "kotlin"
+      }
+    ],
+    "fabric-datagen": [
+      {
+        "value": "kevinsmod.LOTRKDataGenerator",
+        "adapter": "kotlin"
+      }
+    ]
+  },
+  "mixins": [
+    "lotrk.mixins.json",
+    {
+      "config": "lotrk.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.3",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "fabric-language-kotlin": "*",
+    "spell_engine": "*",
+    "spell_power": "*"
+  }
+}
